@@ -18,12 +18,13 @@ Create API to create EOS Accounts. The API has 4 states
 
 ### API
 - Endpoints 
-  - POST user/
-    - example POST user/?username=ericpassmore
-  - GET user/
-  - POST eos-account/
-  - GET eos-account/
-  - GET eos-account/exists 
+  - POST /v1/wallet/sign-up
+    - returns 409 Duplicate
+    - returns 201 Created
+    - returns 400 client error
+    - returns 500 service error
+  - GET /v1/wallet/
+  - GET /v1/wallet/exists 
 
 ### Classes
 
