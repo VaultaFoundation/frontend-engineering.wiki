@@ -7,4 +7,4 @@ Welcome to the frontend-engineering wiki!
 # Antelope APIs
 
 # Prototypes
-- [Create EOS Accounts](prototypes/create-eos-accounts.md)
+- [Create EOS Accounts](create-eos-accounts.md)
