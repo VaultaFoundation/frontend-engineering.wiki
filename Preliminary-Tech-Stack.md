@@ -30,7 +30,7 @@
 * AWS
 
 ## ESLINT
-* 2 spaces
+* 4 spaces
 * dangling commas
 
 ## Prettier
@@ -40,7 +40,7 @@
 * SveltKit-generated + /[scripts, configs] + /src/[utils, mocks, tests]
 
 ## Package manager
-* NPM
+* yarn
 
 ##Version Manager
 *NVM
