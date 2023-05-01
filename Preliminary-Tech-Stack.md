@@ -1,0 +1,48 @@
+# Team Decisions for Tech Stack (subject to change)
+
+## Frontend Framework
+* Svelte
+
+## CSS framework
+* Tailwind
+
+## Testing
+* Test runner: Vitest
+* Build tool/runner: Vite
+
+## Backend Framework
+* Express.js
+
+## TS
+* Target ES6
+* Compiler >= 5.0
+## DB
+* Posgtres
+
+## ORM
+* Prisma
+
+## Version Control
+* Semantic release
+* https://github.com/semantic-release/semantic-release
+
+## Cloud Service
+* AWS
+
+## ESLINT
+* 2 spaces
+* dangling commas
+
+## Prettier
+* Inherits ESLINT rules + recommended
+
+## Directory structure
+* SveltKit-generated + /[scripts, configs] + /src/[utils, mocks, tests]
+
+## Package manager
+* NPM
+
+##Version Manager
+*NVM
+
+
