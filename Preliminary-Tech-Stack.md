@@ -35,6 +35,7 @@
 
 ## Prettier
 * Inherits ESLINT rules + recommended
+* Spaces between brackets (e.g. `{ hello, world }` )
 
 ## Directory structure
 * SveltKit-generated + /[scripts, configs] + /src/[utils, mocks, tests]
