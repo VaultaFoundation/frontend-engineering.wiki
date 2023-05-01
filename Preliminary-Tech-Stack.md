@@ -43,7 +43,7 @@
 ## Package manager
 * yarn
 
-##Version Manager
-*NVM
+## Version Manager
+* NVM
 
 
