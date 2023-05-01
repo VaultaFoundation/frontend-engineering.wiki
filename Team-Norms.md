@@ -8,7 +8,7 @@
 * Description, reproduction steps, expected behavior, actual behavior (screenshots video)
 
 ## Branch Naming
-* <your initials>/GH-<issue number>-<a few words mirroring the issue title>
+* <your initials>/GH-[issue number]-[a few words mirroring the issue title]
 
 ## Ownership
 * You own the issue. Keep at it until its done. Don't jump around to other stories while you are working on something. You are responsible for any breakages your changes may cause when it is deployed. 
@@ -24,7 +24,7 @@
 ## PRs
 
 ### PR name
-* GH-<issue number>|<issue title>|<who worked on it if more than 1>
+* GH-[issue number]|[issue title]|[who worked on it if more than 1]
 
 ### PR review and approval
 *At least one person who is not listed in the PR name (didn't work on it directly)
