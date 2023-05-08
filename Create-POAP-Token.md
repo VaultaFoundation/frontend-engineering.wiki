@@ -5,3 +5,4 @@ POAP, which stands for Proof of Attendance Protocol, uses the ERC-721 standard. 
    - [What does `_safeMint` function do](Explain-Safe-Mint)
    - [What does `_setTokenURI` function do](Explain-Set-Token-URL)
    - [ERC-721 Metadata JSON Schema](ERC-721-Metadata-Schema)
+   - [Limit Minting Time Window](ERC-721-Limit-Minting-Time)
