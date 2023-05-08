@@ -1,0 +1,1 @@
+- Example of meta-mask sync button in svelte https://github.com/RayMPerry/ll-old-site/blob/master/src/components/SyncButton.svelte
