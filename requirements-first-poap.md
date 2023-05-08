@@ -1,0 +1,5 @@
+- Should we allow transfer of POAP tokens? Ideally no transfer , for our first iteration lets not worry about this. We can add it and test it in a future iteration (crawl, walk, run)
+- Can our POAP tokens expire? No expiration for POAP tokens, as there isn't a clear use case. If we can figure out a cool use for this feature we may add it later.
+- Uniqueness of Meta-Data URL - Staring out meta-data URL will be unique by event or meeting. Personalization is out of of scope.
+- 
+
