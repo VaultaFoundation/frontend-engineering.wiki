@@ -16,6 +16,7 @@ We will need to create a system that verifies attendance and then interacts with
 6. **Mint tokens for verified attendees:** Once a user is verified as an attendee, use the Web3.js or Ethers.js library to call the minting function of your smart contract, passing the user's Ethereum address as the recipient. This will mint an ERC-721 token and transfer it to the user's wallet. This will also generate the meta-data JSON for the token, and store that meta-data off chain.
 7. **Display user tokens:** Use the web application to fetch and display the ERC-721 tokens held by the user. You can show token details, images, and other metadata fetched from the smart contract and token URIs.
 
+## ERC-721 Smart Contracts
 - [How To Create a ERC-721 Contract](How-To-Create-ERC-721) 
    - [What does `_safeMint` function do](Explain-Safe-Mint)
    - [What does `_setTokenURI` function do](Explain-Set-Token-URL)
