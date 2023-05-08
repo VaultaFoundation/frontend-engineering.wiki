@@ -7,3 +7,4 @@ POAP, which stands for Proof of Attendance Protocol, uses the ERC-721 standard. 
    - [ERC-721 Metadata JSON Schema](ERC-721-Metadata-Schema)
    - [Limit Minting Time Window](ERC-721-Limit-Minting-Time)
    - [Only Ownable Modify to Limit Minting](only-ownable-contract-modifier)
+   - [Multiple Modifiers on a Smart Contract](example-contract-multiple-modifiers)
