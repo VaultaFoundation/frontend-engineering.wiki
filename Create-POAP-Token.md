@@ -7,14 +7,21 @@ We will need to create a system that verifies attendance and then interacts with
 
 1. **Create an ERC-721 smart contract:** Develop an ERC-721 smart contract that supports minting tokens with the necessary metadata. You can use OpenZeppelin's ERC-721 implementation as a base.
 2. **Deploy the smart contract:** Deploy the smart contract to the Ethereum network (either mainnet or testnet) and note the contract address and ABI (Application Binary Interface).
-3. **Develop a web application:** Build a web application using our new Frontend Engineering Application Template. The application should include a user authentication or registration system to identify meeting attendees.
-4. **Verify attendance:** Implement a method to verify that a user has attended the meeting. This can be done in various ways, such as:
+3. **Develop a web application to issue tokens:** Build a web application using our new Frontend Engineering Application Template. The application should include a user authentication or registration system to identify meeting attendees.
+   - Integrate a JavaScript library such as Web3.js or Ethers.js into your web application to interact with your smart contract
+   - Connect user wallets (e.g., MetaMask) to your application to receive view ERC-721 tokens.
+   - Make call to mint tokens for verified attendees. Use Web3.js or Ethers.js to call the minting function of the smart contract
+       - pass in the attendee's Ethereum address as the recipient 
+4. **Display user tokens:** Use the web application to fetch and display the ERC-721 tokens held by the user. You can show token details, images, and other metadata fetched from the smart contract and token URIs.
+
+#### Minting Tokens
+Calling the minting function of the smart contract, will mint an ERC-721 token and transfer it to the user's wallet. The web application will need to generate meta-data, an associated URL, and store that meta data off chain. The URL will be associated with specific token. Later on that URL will be used to retrieve the meta-data specific to that token in a JSON format. See [ERC-721 Metadata JSON Schema](ERC-721-Metadata-Schema)
+
+#### Verify Attendance 
+It is important to implement a method to verify that a user has attended the meeting or event. This can be done in various ways, such as:
    - Using a unique code provided to attendees during the meeting.
    - Requiring attendees to log in to the website during the meeting and registering their presence.
    - Integrating with a third-party service that tracks attendance (like Zoom, Google Meet, or Microsoft Teams).
-5. **Integrate Web3.js or Ethers.js:** Integrate a JavaScript library such as Web3.js or Ethers.js into your web application to interact with the Ethereum network and your smart contract. Users will need to connect their wallets (e.g., MetaMask) to your application to receive the ERC-721 tokens.
-6. **Mint tokens for verified attendees:** Once a user is verified as an attendee, use the Web3.js or Ethers.js library to call the minting function of your smart contract, passing the user's Ethereum address as the recipient. This will mint an ERC-721 token and transfer it to the user's wallet. This will also generate the meta-data JSON for the token, and store that meta-data off chain.
-7. **Display user tokens:** Use the web application to fetch and display the ERC-721 tokens held by the user. You can show token details, images, and other metadata fetched from the smart contract and token URIs.
 
 ## ERC-721 Smart Contracts
 - [How To Create a ERC-721 Contract](How-To-Create-ERC-721) 
