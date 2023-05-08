@@ -10,3 +10,4 @@ Welcome to the frontend-engineering wiki!
 
 # Prototypes
 - [Create EOS Accounts](Create-EOS-Accounts)
+- [Create Proof of Attendance Protocol Token](Create-POAP-Token)
