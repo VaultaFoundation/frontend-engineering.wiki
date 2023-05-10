@@ -47,8 +47,7 @@
 * NVM
 
 ## EVM Tooling 
-* Environment and testing tools (e.g. hardhat)
-* Javascript package (e.g. ehters.js)
-* IDE for solidity development (e.g. remix and/or vs-code plugin)
+* Environment and testing tools - Hardhat
+* Javascript package - Ethers.js
 
 
