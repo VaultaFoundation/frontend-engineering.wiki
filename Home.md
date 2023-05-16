@@ -4,7 +4,8 @@ Welcome to the frontend-engineering wiki!
 * Starting tech stack found [here](https://github.com/eosnetworkfoundation/frontend-engineering/wiki/Preliminary-Tech-Stack)
 * Team norms for various areas such as PRs and releases can be found [here](https://github.com/eosnetworkfoundation/frontend-engineering/wiki/Team-Norms)
 
-# Applications
+# Practical How-Tos
+* [Generate open API documentation from tests](dredd-generate-openapi-docs)
 
 # Antelope APIs
 
