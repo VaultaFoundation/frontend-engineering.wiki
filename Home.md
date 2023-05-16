@@ -6,6 +6,7 @@ Welcome to the frontend-engineering wiki!
 
 # Practical How-Tos
 * [Generate open API documentation from tests](dredd-generate-openapi-docs)
+* [Download and Setup Nginx as an image service](nginx-image-service)
 
 # Antelope APIs
 
