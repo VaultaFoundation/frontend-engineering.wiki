@@ -10,3 +10,55 @@ Creates directories for Logs and Webroot. Updates the configuration files to hav
 1. `git clone https://github.com/eosnetworkfoundation/enf-poap-service`
 2. `cd enf-poap-service/scripts`
 3. `./generic-nginx-setup.sh` 
+
+
+## Image Service
+
+Optional: Create virtual environment for python. 
+1. `python3 -m venv venv`
+2. `source venv/bin/activate`
+ 
+Install the python package manager. Flask is python web container.
+1. Install pip `python3 -m ensurepip`
+2. `pip install Flask`
+3. `pip install Flask-Uploads`
+4. Change the import in `./venv/lib/python3.9/site-packages/flask_uploads.py`
+- FROM `from werkzeug import secure_filename, FileStorage`
+- TO 
+```
+from werkzeug.utils import secure_filename
+from werkzeug.datastructures import  FileStorage
+```
+
+Run the program in the background
+1. `python3 ./flask-upload-service.py &`
+
+Test the program
+1. Upload `curl -X POST -F photo=@filename http://127.0.0.1:3000/image/123.png`
+- filename will be same as your file name on URL `123.png` in this case
+2. Retrieve `curl -X GET http://127.0.0.1:3000/image/123.png`
+- may use a browser
+
+## Set Nginx to front image service
+1. add this to the file `/usr/local/etc/nginx/sites-enabled/image-service.conf`
+```
+    location /image/ {
+      proxy_pass http://127.0.0.1:3000;
+    }
+```
+2. `sudo nginx -s stop`
+3. `sudo nginx`
+
+## Final Test
+1. Upload `curl -X POST -F photo=@filename http://localhost:8080/image/123.png`
+- filename will be same as your file name on URL `123.png` in this case
+2. Retrieve `curl -X GET http://localhost:8080/image/123.png`
+- may use a browser
+
+
+
+
+
+
+
+
