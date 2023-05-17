@@ -49,6 +49,10 @@ Test the program
 2. `sudo nginx -s stop`
 3. `sudo nginx`
 
+## Exit Python Virtual Env
+type this in your shell
+1. `deactivate`
+
 ## Final Test
 1. Upload `curl -X POST -F photo=@filename http://localhost:8080/image/123.png`
 - filename will be same as your file name on URL `123.png` in this case
