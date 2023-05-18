@@ -44,6 +44,7 @@ Test the program
 
 ## Set Nginx to front image service
 1. add this to the file `/usr/local/etc/nginx/sites-enabled/image-service.conf`
+This will route all requests that come into nginx with path `image/` and send it to our python/Flask image service.
 ```
     location /image/ {
       proxy_pass http://127.0.0.1:3000;
