@@ -34,9 +34,9 @@ Run the program in the background
 1. `python3 ./flask-upload-service.py &`
 
 Test the program
-1. Upload `curl -X POST -F photo=@filename http://127.0.0.1:3000/image/123.png`
+1. Upload `curl -X POST -F photo=/Users/me/Desktop/myphoto.png http://127.0.0.1:3000/image/123.png`
 - filename will be same as your file name on URL `123.png` in this case
-- the @filename is the full path to your local image, on your device
+- the `/Users/me/Desktop/myphoto.png` is the full path to your local image, on your device
 2. Retrieve `curl -X GET http://127.0.0.1:3000/image/123.png`
 - may use a browser
 
@@ -55,7 +55,7 @@ type this in your shell
 1. `deactivate`
 
 ## Final Test
-1. Upload `curl -X POST -F photo=/Users/me/Desktop/myphone.png http://localhost:8080/image/123.png`
+1. Upload `curl -X POST -F photo=/Users/me/Desktop/myphote.png http://localhost:8080/image/123.png`
 - filename will be same as your file name on URL `123.png` in this case
 2. Retrieve `curl -X GET http://localhost:8080/image/123.png`
 - may use a browser
