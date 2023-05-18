@@ -35,8 +35,10 @@ Run the program in the background
 
 Test the program
 1. Upload `curl -X POST -F photo=/Users/me/Desktop/myphoto.png http://127.0.0.1:3000/image/123.png`
-- filename will be same as your file name on URL `123.png` in this case
-- the `/Users/me/Desktop/myphoto.png` is the full path to your local image, on your device
+- The uploaded file will be renamed. The filename of the URL is configurable, and the service will write out the image to match file name on the URL. In this case the file name is `123.png`.
+- The `/Users/me/Desktop/myphoto.png` is the full path to your local image, on your device
+- The extension `.png` determine the mime type. The uploaded file and the proved file must have the same extenstion
+- The only supported extensions are png, jpeg, jpg, gif, and svg
 2. Retrieve `curl -X GET http://127.0.0.1:3000/image/123.png`
 - may use a browser
 
