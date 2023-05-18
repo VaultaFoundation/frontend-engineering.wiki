@@ -44,7 +44,7 @@ Test the program
 
 ## Set Nginx to front image service
 1. add this to the file `/usr/local/etc/nginx/sites-enabled/image-service.conf`
-This will route all requests that come into nginx with path `image/` and send it to our python/Flask image service.
+This will route all requests that come into nginx with path `image/` and send it to our python/Flask image service. Nginx doesn't provide a specific value in this case. Nginx has full HTTP protocol support while Flask does not. When we move into production we will likely change out from Flask to something else, and having Nginx will enables a full and consistent HTTP protocol. 
 ```
     location /image/ {
       proxy_pass http://127.0.0.1:3000;
