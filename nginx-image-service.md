@@ -36,6 +36,7 @@ Run the program in the background
 Test the program
 1. Upload `curl -X POST -F photo=@filename http://127.0.0.1:3000/image/123.png`
 - filename will be same as your file name on URL `123.png` in this case
+- the @filename is the full path to your local image, on your device
 2. Retrieve `curl -X GET http://127.0.0.1:3000/image/123.png`
 - may use a browser
 
