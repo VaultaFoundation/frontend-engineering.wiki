@@ -14,7 +14,7 @@ Creates directories for Logs and Webroot. Updates the configuration files to hav
 
 ## Image Service
 
-Optional: Create virtual environment for python. A virtual environment isolates your environment variables, and prevents changes in this python virtual environment from impacting your every data environment. This is optional because the setup below is unlikely to change your environment variables, and is low risk. Low risk python code doesn't require a virtual environment. 
+Optional: Create virtual environment for python. A virtual environment isolates your environment variables, and prevents changes in this python virtual environment from impacting your every day environment. This is optional because the setup below is unlikely to change your environment variables, and is low risk. Low risk python code doesn't require a virtual environment. 
 1. `python3 -m venv venv`
 2. `source venv/bin/activate`
  
