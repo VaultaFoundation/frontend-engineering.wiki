@@ -30,14 +30,5 @@ It is important to implement a method to verify that a user has attended the mee
    - Requiring attendees to log in to the website during the meeting and registering their presence.
    - Integrating with a third-party service that tracks attendance (like Zoom, Google Meet, or Microsoft Teams).
 
-## ERC-721 Smart Contracts
-- [How To Create a ERC-721 Contract](How-To-Create-ERC-721) 
-   - [What does `_safeMint` function do](Explain-Safe-Mint)
-   - [What does `_setTokenURI` function do](Explain-Set-Token-URL)
-   - [ERC-721 Metadata JSON Schema](ERC-721-Metadata-Schema)
-   - [Limit Minting Time Window](ERC-721-Limit-Minting-Time)
-   - [Only Ownable Modify to Limit Minting](only-ownable-contract-modifier)
-   - [Multiple Modifiers on a Smart Contract](example-contract-multiple-modifiers)
-
 ## Web App To Issue Tokens
 - [Minting Tokens From Web App](webapp-minting-tokens)
