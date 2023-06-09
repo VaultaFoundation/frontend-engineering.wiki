@@ -1,2 +1,0 @@
-- Example of meta-mask sync button in svelte https://github.com/RayMPerry/ll-old-site/blob/master/src/components/SyncButton.svelte
-- Spike - Minting in the browser or minting in the node service. We will prototype out both options doing Option 1 inside the browser first, and then followed by Option 2 inside the node service. After we complete the prototypes we will list out pros and cons. 
