@@ -29,6 +29,3 @@ It is important to implement a method to verify that a user has attended the mee
    - Using a unique code provided to attendees during the meeting.
    - Requiring attendees to log in to the website during the meeting and registering their presence.
    - Integrating with a third-party service that tracks attendance (like Zoom, Google Meet, or Microsoft Teams).
-
-## Web App To Issue Tokens
-- [Minting Tokens From Web App](webapp-minting-tokens)
