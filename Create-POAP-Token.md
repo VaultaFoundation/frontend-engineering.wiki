@@ -1,6 +1,5 @@
 ## Project Notes
 - [Requirements for POAP](requirements-first-poap)
-- [Tech Notes](tech-notes-first-poap)
 - [Diagrams](https://lucid.app/lucidspark/786adce6-0ab3-4323-8ff2-9fecd7ee0d76/edit?beaconFlowId=42B3EF4425EDAC86&invitationId=inv_15c6dd2e-8db9-42d1-9465-0669a3196d1f&page=0_0#)
 
 ## What is POAP
